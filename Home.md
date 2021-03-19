@@ -8,3 +8,11 @@ Desde sempre tenho muito contato com a área de T.I, agora, aos meus 18 anos, cr
 ### Yuri Barboza Bezerra Santos
 
 Sócio-Diretor e co-fundador da StartU - Eficiência Digital, startup de agência voltada para tudo que envolve o meio digital localizada no edifício Amazônia em Alphaville, SP. Entusiasta de tecnologia desde os 10 anos de idade, gosta de ler e aprender sobre novidades da área. Experiência em áreas como: criação de projetos eletrônicos; manutenção de computadores; design gráfico; automação; desenvolvimento de websites institucionais & e-commerce e marketing. Sempre atrás de aprender com as pessoas. Ética, honestidade e transparência.
+
+## Vídeo Explicativo
+
+https://www.youtube.com/watch?v=1AnpqpqO5UQ
+
+## Diagrama de atividades
+
+https://user-images.githubusercontent.com/64622996/111722743-34803000-8841-11eb-897e-041acb599253.PNG
