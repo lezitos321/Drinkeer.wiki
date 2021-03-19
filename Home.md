@@ -1,5 +1,5 @@
 # Drinkeer
-Drinkeer é um ambiente virtual de ingredientes para drinks sob demanda! Um mundo gigantesco de cultura, tipos, histórias, técnicas e variações, demanda uma plataforma onde todos, sejam profissionais, pessoas que tem apenas o hobby de fazer drinks ou até mesmo quem quer aprender a fazer um Dry Martini para os amigos no fim de semana, possa escolher o drink que deseja fazer e receber em sua casa todos os ingredientes necessários para por a mão na massa. Além disso, ao escolher o drink desejado, o app te mostra como fazer, suas técnicas e variações!
+Drinkeer é um ambiente virtual de ingredientes para drinks sob demanda! Um mundo gigantesco de cultura, tipos, histórias, técnicas e variações, demanda uma plataforma onde todos, sejam profissionais, pessoas que tem apenas o hobby de fazer drinks ou até mesmo quem quer aprender a fazer um Dry Martini para os amigos no fim de semana, possa escolher o drink que deseja e o limite de custo, seja com ingredientes mais baratos ou mais caros para uma maior qualidade e degustação, e receber em sua casa todos os ingredientes necessários para por a mão na massa. Além disso, ao escolher o drink desejado, o app te mostra como fazer, suas técnicas e variações!
 
 ### Leonardo Calisto De Faria Simões
 
