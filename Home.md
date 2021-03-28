@@ -16,3 +16,7 @@ https://www.youtube.com/watch?v=1AnpqpqO5UQ
 ## Diagrama de atividades
 
 https://user-images.githubusercontent.com/64622996/111722743-34803000-8841-11eb-897e-041acb599253.PNG
+
+## Diagrama de classes
+
+https://user-images.githubusercontent.com/64622996/112766251-42734500-8fe7-11eb-9085-a6a0c41915d9.PNG
