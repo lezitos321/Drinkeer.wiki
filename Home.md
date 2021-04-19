@@ -20,3 +20,7 @@ https://user-images.githubusercontent.com/64622996/111722743-34803000-8841-11eb-
 ## Diagrama de classes
 
 https://user-images.githubusercontent.com/64622996/112766251-42734500-8fe7-11eb-9085-a6a0c41915d9.PNG
+
+## Modelo de análize - Telas e navegação
+
+https://github.com/lezitos321/Drinkeer/files/6332632/modelo_de_analise_drinkeer.pdf
