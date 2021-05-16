@@ -28,3 +28,7 @@ https://github.com/lezitos321/Drinkeer/files/6332632/modelo_de_analise_drinkeer.
 ## Casos de uso
 
 https://user-images.githubusercontent.com/64622996/118414225-bc37be80-b679-11eb-99ea-d67f4e3116d5.PNG
+
+## Diagrama de sequencias
+
+https://user-images.githubusercontent.com/64622996/118416816-cfea2180-b687-11eb-95ec-80ddf54c52a8.PNG
