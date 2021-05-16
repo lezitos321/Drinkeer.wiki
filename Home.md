@@ -24,3 +24,7 @@ https://user-images.githubusercontent.com/64622996/112766251-42734500-8fe7-11eb-
 ## Modelo de análize - Telas e navegação
 
 https://github.com/lezitos321/Drinkeer/files/6332632/modelo_de_analise_drinkeer.pdf
+
+## Casos de uso
+
+https://user-images.githubusercontent.com/64622996/118414225-bc37be80-b679-11eb-99ea-d67f4e3116d5.PNG
