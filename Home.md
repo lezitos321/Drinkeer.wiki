@@ -31,4 +31,4 @@ https://user-images.githubusercontent.com/64622996/120127549-0b134700-c196-11eb-
 
 ## Diagrama de sequencias
 
-https://user-images.githubusercontent.com/64622996/118416816-cfea2180-b687-11eb-95ec-80ddf54c52a8.PNG
+https://user-images.githubusercontent.com/64622996/120127706-72c99200-c196-11eb-8078-3d46f3a63ce2.PNG
