@@ -19,7 +19,7 @@ https://user-images.githubusercontent.com/64622996/111722743-34803000-8841-11eb-
 
 ## Diagrama de classes
 
-https://user-images.githubusercontent.com/64622996/112766251-42734500-8fe7-11eb-9085-a6a0c41915d9.PNG
+https://user-images.githubusercontent.com/64622996/120127513-f0d96900-c195-11eb-852b-5ffbb9ce6c79.jpg
 
 ## Modelo de análize - Telas e navegação
 
@@ -27,7 +27,7 @@ https://github.com/lezitos321/Drinkeer/files/6332632/modelo_de_analise_drinkeer.
 
 ## Casos de uso
 
-https://user-images.githubusercontent.com/64622996/118414225-bc37be80-b679-11eb-99ea-d67f4e3116d5.PNG
+https://user-images.githubusercontent.com/64622996/120127549-0b134700-c196-11eb-964d-677ad51b837c.PNG
 
 ## Diagrama de sequencias
 
