@@ -48,3 +48,7 @@ Segue abaixo o Diagrama de Pacotes.
 ## Diagrama de pacotes
 
 https://user-images.githubusercontent.com/64622996/120256009-99093380-c263-11eb-812b-43add0d673b4.PNG
+
+## Diagrama de componentes
+
+https://user-images.githubusercontent.com/64622996/120257379-880df180-c266-11eb-8b06-dde6ce39b81c.PNG
