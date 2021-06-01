@@ -32,3 +32,18 @@ https://user-images.githubusercontent.com/64622996/120127549-0b134700-c196-11eb-
 ## Diagrama de sequencias
 
 https://user-images.githubusercontent.com/64622996/120127706-72c99200-c196-11eb-8078-3d46f3a63ce2.PNG
+
+## Definição de componentes
+
+Os componentes definidos foram separados em 3 pacotes, sendo esses:
+
+- Pacote de Interfaces com Usuário, contendo os componentes: Interface de login, Interface de escolha de drinks, Interface de execução do pedido e Interface do entregador. 
+
+- Pacote de Domínio, contendo os componentes: Drinks, Pedidos, usuários, Entregadores e Sistema de calculo de preços.
+
+- Pacote do Banco de dados, contendo os componentes: Persistência Drinks, Persistência Pedidos, Persistência Usuários, Persistência Entregadores.
+
+Segue abaixo o Diagrama de Pacotes.
+
+## Diagrama de pacotes
+
